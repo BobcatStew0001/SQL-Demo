@@ -1,6 +1,6 @@
 /* joins: select all the computers from the products table:
 using the products table and the categories table, return the product name and the category name */
- select products.name, categories.name from product join categories on products.categoryID = categories.CategoryID where categories.name = 'computer'; 
+select products.name, categories.name from products join categories on products.categoryID = categories.CategoryID where categories.name = 'Computers'; 
 select products.name, products.price, reviews.rating from products join reviews on products.productID = reviews.productID where reviews.rating = 5;  
 /* joins: find the employee with the most total quantity sold.  use the sum() function and group by */
 SELECT employees.EmployeeID, sum(sales.quantity) AS total_sold from employees join sales on employees.employeeID = sales.employeeID group by employees.employeeID order by total_sold DESC Limit 1;

@@ -22,6 +22,6 @@ select *  from products where onsale = 1;
 select avg(price) from products; 
 
 -- find all Geek Squad employees who don't have a middle initial
-select * from employees where title = 'geek squad' and middleintial is null; 
+select * from employees where title = 'geek squad' and middleinitial is null; 
 -- find all products from the products table whose stock level is in the range -- of 500 to 1200. Order by Price from least to greatest. Hint: Use the between keyword
-select * from products where stock between 500 and 1200 order by price asc;
+select * from products where StockLevel between 500 and 1200 order by price asc;
